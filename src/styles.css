@@ -1,3 +1,366 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Roboto:wght@300;400;500;700&display=swap');
+
+* {
+	margin: 0;
+	padding: 0;
+	border: 0;
+}
+
 body {
-	background-color: pink;
+	background-color: #0991b2;
+}
+
+p {
+	line-height: 1.8rem;
+}
+
+#about-me {
+	display: flex;
+	align-items: center;
+	height: 58vh;
+	margin: 21vh;
+}
+
+.close-up-img {
+	height: 58vh;
+	width: 58vh;
+	flex-shrink: 0;
+	background-image: url(images/crew_artwork_9OfnD7lxgIj3BNQpJFnwxnwl6w5.webp);
+	background-size: cover;
+	display: flex;
+	justify-content: center;
+	box-shadow: 1px 1px 6px rgba(0, 0, 0, 0.5);
+}
+
+.overlay-text {
+	font-family: 'Playfair Display', serif;
+	color: white;
+	font-size: 6vh;
+	margin-top: 90%;
+	text-shadow: 0px 2px 3px rgba(0, 0, 0, 0.5);
+}
+
+.about-me.box {
+	width: auto;
+	padding: 24px;
+	box-shadow: 1px 1px 6px rgba(0, 0, 0, 0.5);
+	background-color: white;
+	display: flex;
+	flex-direction: column;
+	gap: 16px;
+}
+
+.about-me.header {
+	font-family: 'Playfair Display', serif;
+	font-weight: normal;
+	font-size: 2rem;
+}
+
+.about-me.body-text {
+	font-size: 1.2rem;
+	font-family: 'Roboto', Arial, Helvetica, sans-serif;
+	color: #575655;
+}
+
+.about-me.socials {
+	margin-top: 16px;
+	align-self: flex-end;
+	justify-self: end;
+	display: flex;
+	align-items: end;
+}
+
+.about-me.socials img {
+	height: 32px;
+	width: 32px;
+	margin: 4px;
+	transition: transform ease-in-out 0.1s;
+}
+
+.about-me.socials img:hover {
+	cursor: pointer;
+	transform: scale(1.2);
+}
+
+header .bg {
+	background-color: #0991b2;
+	margin: 0;
+	padding: 0;
+	border: 0;
+	width: 100vw;
+}
+
+.seperator {
+	width: 0;
+	height: 0;
+	border-left: 100vw solid transparent;
+	border-bottom: 20vw solid white;
+	margin-top: -20vw;
+}
+
+section {
+	background-color: white;
+	padding: 15vh;
+	padding-top: 8vh;
+	padding-bottom: 20vh;
+}
+
+.header-div {
+	margin-bottom: 32px;
+}
+
+.header-div .header {
+	font-family: 'Playfair Display', serif;
+	font-weight: normal;
+	font-size: 3rem;
+}
+
+div.my-work {
+	display: grid;
+	grid-template-columns: 1fr 1fr 1fr;
+	gap: 48px;
+}
+
+div.my-work .work-element {
+	width: auto;
+	height: 30vw;
+	display: flex;
+	flex-direction: column;
+	box-shadow: 1px 1px 6px rgba(0, 0, 0, 0.5);
+	transition: transform 0.15s ease-in-out;
+}
+
+div.my-work .work-element:hover {
+	transform: translateY(-4px);
+}
+
+div.my-work .work-element img {
+	width: 100%;
+	flex: 7;
+}
+
+div.my-work .work-element .content {
+	width: 100%;
+	flex: 5;
+	padding: 16px;
+	display: flex;
+	flex-direction: column;
+}
+
+.content .header {
+	display: flex;
+	justify-content: space-between;
+	padding-right: 32px;
+}
+
+.content .header h3 {
+	font-family: 'Playfair Display', serif;
+	font-weight: normal;
+	font-size: 1.35rem;
+}
+
+.content .header .buttons {
+	display: flex;
+}
+
+.work-element .content p {
+	font-family: 'Roboto', Arial, Helvetica, sans-serif;
+	color: #575655;
+}
+
+.header .buttons img {
+	height: 24px;
+	width: 24px;
+	transition: transform ease-in-out 0.1s;
+}
+
+.header .buttons img:hover {
+	cursor: pointer;
+	transform: scale(1.2);
+}
+
+.seperator-2 {
+	width: 0;
+	height: 0;
+	border-right: 100vw solid transparent;
+	border-bottom: 10vw solid #0991b2;
+	margin-top: -10vw;
+}
+
+footer {
+	background-color: #0991b2;
+}
+
+footer div.contact {
+	padding: 10vh;
+	display: flex;
+	justify-content: space-evenly;
+	align-items: center;
+	color: white;
+	font-family: 'Roboto', Arial, Helvetica, sans-serif;
+	gap: 16px;
+}
+
+.contact .info {
+	display: flex;
+	flex-direction: column;
+	gap: 16px;
+}
+
+.contact .info h1 {
+	font-family: 'Playfair Display', serif;
+	font-weight: normal;
+	font-size: 2rem;
+}
+
+.contact .info .phone,
+.contact .info .mail {
+	display: flex;
+	gap: 8px;
+	align-items: center;
+}
+
+.contact .info .phone div {
+	width: 24px;
+	height: 24px;
+	background-color: white;
+	mask: url(images/phone.svg) no-repeat center;
+	-webkit-mask: url(images/phone.svg) no-repeat center;
+}
+
+.contact .info .mail div {
+	width: 24px;
+	height: 24px;
+	background-color: white;
+	mask: url(images/email.svg) no-repeat center;
+	-webkit-mask: url(images/email.svg) no-repeat center;
+}
+
+.contact .info .socials svg {
+	height: 32px;
+	width: 32px;
+	margin-right: 8px;
+	transition: transform 0.175s ease-in-out;
+}
+
+.contact .info .socials svg:hover {
+	cursor: pointer;
+	transform: scale(1.2);
+}
+
+@media (max-width: 1024px) {
+	#about-me {
+		margin: 5vh;
+		flex-direction: column;
+		align-items: center;
+		height: auto;
+	}
+
+	.close-up-img {
+		height: 21vh;
+		width: 21vh;
+		flex-shrink: 1;
+		background-image: url(images/crew_artwork_9OfnD7lxgIj3BNQpJFnwxnwl6w5.webp);
+		background-size: cover;
+		display: flex;
+		justify-content: center;
+		box-shadow: 1px 1px 6px rgba(0, 0, 0, 0.5);
+		margin-bottom: -5vh;
+		z-index: 3;
+	}
+
+	.overlay-text {
+		font-size: 2vh;
+		margin-top: 88%;
+		text-wrap: nowrap;
+	}
+
+	.about-me.box {
+		padding: 24px;
+		box-shadow: 1px 1px 6px rgba(0, 0, 0, 0.5);
+		background-color: white;
+		display: flex;
+		flex-direction: column;
+		gap: 16px;
+		z-index: 2;
+		max-width: 500px;
+	}
+
+	.about-me.box h2 {
+		align-self: center;
+		margin-right: 30px;
+		margin-top: 4.8vh;
+	}
+
+	.about-me.box p {
+		font-size: 1.5vw;
+		line-height: 2.5vw;
+	}
+
+	.about-me.box .socials {
+		align-items: center;
+		align-self: center;
+	}
+
+	.seperator,
+	.seperator-2 {
+		display: none;
+	}
+
+	footer div.contact {
+		padding: 5vh;
+	}
+
+	.contact img {
+		width: 30vh;
+		height: auto;
+	}
+
+	section {
+		padding: 5vh;
+		padding-top: 8vh;
+		padding-bottom: 8vh;
+	}
+
+	div.my-work {
+		gap: 2vh;
+	}
+
+	div.my-work .work-element p {
+		font-size: 1.5vw;
+		line-height: 2.5vw;
+		margin-right: 3vh;
+	}
+
+	div.my-work .work-element h3 {
+		font-size: 2vw;
+	}
+}
+
+@media (max-width: 750px) {
+	#about-me .close-up-img .overlay-text {
+		margin-top: 83%;
+	}
+
+	div.my-work {
+		grid-template-columns: 1fr;
+		gap: 8vw;
+	}
+
+	div.my-work .work-element {
+		height: auto;
+	}
+
+	footer div.contact {
+		flex-direction: column;
+	}
+
+	.contact img {
+		display: none;
+	}
+
+	.about-me.box h2 {
+		margin: 0;
+		margin-top: 2vh;
+	}
 }
